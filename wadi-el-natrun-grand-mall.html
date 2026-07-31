@@ -1,0 +1,1975 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="وادي النطرون جراند مول — أكبر وجهة للتسوق والترفيه في وادي النطرون. محلات، مطاعم، سينما، ترفيه، وخدمات لكل العيلة.">
+<meta name="keywords" content="وادي النطرون, مول, تسوق, ترفيه, مطاعم, سينما">
+<meta property="og:title" content="وادي النطرون جراند مول">
+<meta property="og:description" content="مش مجرد مول... دي تجربة كاملة">
+<title>وادي النطرون جراند مول | Wadi El Natrun Grand Mall</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --gold-dark: #9A7A30;
+    --navy: #0D1B2A;
+    --navy-mid: #1A2E45;
+    --navy-light: #243B55;
+    --white: #FFFFFF;
+    --off-white: #F8F6F0;
+    --gray-100: #F0EDE6;
+    --gray-200: #D8D3C8;
+    --gray-400: #A09880;
+    --gray-600: #6B6358;
+    --text-dark: #1A1610;
+    --text-mid: #4A3F30;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'Cairo', 'Segoe UI', Arial, sans-serif;
+    background: var(--white);
+    color: var(--text-dark);
+    direction: rtl;
+    overflow-x: hidden;
+  }
+
+  /* ── TYPOGRAPHY ── */
+  h1, h2, h3, h4 { font-family: 'Cairo', sans-serif; font-weight: 900; line-height: 1.2; }
+  p { line-height: 1.8; }
+  .gold { color: var(--gold); }
+  .gold-text { background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+  /* ── NAVBAR ── */
+  #navbar {
+    position: fixed; top: 0; right: 0; left: 0; z-index: 1000;
+    background: rgba(13, 27, 42, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201, 168, 76, 0.3);
+    transition: all 0.3s ease;
+  }
+  .nav-inner {
+    max-width: 1400px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 2rem; height: 70px;
+  }
+  .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .nav-logo-icon {
+    width: 44px; height: 44px; border-radius: 8px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; font-weight: 900; color: var(--navy); font-family: 'Cairo', sans-serif;
+  }
+  .nav-logo-text { color: var(--white); }
+  .nav-logo-text .en { font-size: 11px; color: var(--gold); letter-spacing: 1px; text-transform: uppercase; }
+  .nav-logo-text .ar { font-size: 15px; font-weight: 700; line-height: 1; }
+  .nav-links { display: flex; align-items: center; gap: 0; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.8); text-decoration: none; font-size: 14px; font-weight: 600;
+    padding: 0.5rem 1rem; border-radius: 6px; transition: all 0.2s ease; white-space: nowrap;
+  }
+  .nav-links a:hover { color: var(--gold); background: rgba(201,168,76,0.1); }
+  .nav-cta {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--navy) !important; border-radius: 8px !important; font-weight: 900 !important;
+    padding: 0.5rem 1.2rem !important;
+  }
+  .nav-cta:hover { opacity: 0.9; background: var(--gold-light) !important; color: var(--navy) !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+  .hamburger span { width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: 0.3s; }
+  .mobile-menu {
+    display: none; flex-direction: column; background: var(--navy);
+    border-top: 1px solid rgba(201,168,76,0.2); padding: 1rem;
+  }
+  .mobile-menu a { color: var(--white); text-decoration: none; padding: 0.8rem 1rem; border-radius: 6px; font-size: 15px; font-weight: 600; }
+  .mobile-menu a:hover { background: rgba(201,168,76,0.15); color: var(--gold); }
+
+  /* ── HERO ── */
+  #hero {
+    position: relative; min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; background: var(--navy);
+  }
+  .hero-video-bg {
+    position: absolute; inset: 0; z-index: 0;
+    background: linear-gradient(135deg, #0D1B2A 0%, #1A2E45 30%, #0A1520 60%, #1A1610 100%);
+  }
+  .hero-particles { position: absolute; inset: 0; z-index: 1; overflow: hidden; }
+  .particle {
+    position: absolute; width: 2px; height: 2px; background: var(--gold);
+    border-radius: 50%; opacity: 0; animation: float-particle linear infinite;
+  }
+  @keyframes float-particle {
+    0% { opacity: 0; transform: translateY(100vh) scale(0); }
+    10% { opacity: 0.8; }
+    90% { opacity: 0.4; }
+    100% { opacity: 0; transform: translateY(-10vh) scale(1.5); }
+  }
+  .hero-overlay {
+    position: absolute; inset: 0; z-index: 2;
+    background: radial-gradient(ellipse at center, rgba(13,27,42,0.3) 0%, rgba(13,27,42,0.85) 100%);
+  }
+  .hero-geo {
+    position: absolute; inset: 0; z-index: 1;
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 80px, rgba(201,168,76,0.04) 80px, rgba(201,168,76,0.04) 81px),
+      repeating-linear-gradient(90deg, transparent, transparent 80px, rgba(201,168,76,0.04) 80px, rgba(201,168,76,0.04) 81px);
+  }
+  .hero-content {
+    position: relative; z-index: 3; text-align: center;
+    padding: 2rem; max-width: 900px; margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.4);
+    border-radius: 50px; padding: 0.4rem 1.2rem; margin-bottom: 2rem;
+    animation: fadeInDown 0.8s ease both;
+  }
+  .hero-badge span { color: var(--gold); font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+  .hero-badge::before { content: '◆'; color: var(--gold); font-size: 8px; }
+  .hero-title {
+    font-size: clamp(2.4rem, 6vw, 4.5rem); font-weight: 900;
+    color: var(--white); line-height: 1.15; margin-bottom: 1.5rem;
+    animation: fadeInUp 0.9s 0.2s ease both;
+  }
+  .hero-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.3rem); color: rgba(255,255,255,0.75);
+    max-width: 700px; margin: 0 auto 2.5rem; line-height: 1.7;
+    animation: fadeInUp 0.9s 0.4s ease both;
+  }
+  .hero-buttons {
+    display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;
+    animation: fadeInUp 0.9s 0.6s ease both;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--navy); border: none; padding: 0.9rem 2rem; border-radius: 50px;
+    font-size: 15px; font-weight: 900; cursor: pointer; text-decoration: none;
+    transition: all 0.3s ease; font-family: 'Cairo', sans-serif;
+    box-shadow: 0 4px 20px rgba(201,168,76,0.4);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.6); }
+  .btn-outline {
+    background: transparent; color: var(--white);
+    border: 1.5px solid rgba(255,255,255,0.4); padding: 0.9rem 2rem;
+    border-radius: 50px; font-size: 15px; font-weight: 700; cursor: pointer;
+    text-decoration: none; transition: all 0.3s ease; font-family: 'Cairo', sans-serif;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); background: rgba(201,168,76,0.05); }
+  .hero-scroll-indicator {
+    position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); z-index: 3;
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    animation: fadeIn 1s 1.2s ease both; cursor: pointer;
+  }
+  .hero-scroll-indicator span { color: rgba(255,255,255,0.5); font-size: 12px; letter-spacing: 2px; }
+  .scroll-dot {
+    width: 24px; height: 40px; border: 1.5px solid rgba(201,168,76,0.4); border-radius: 12px;
+    display: flex; justify-content: center; padding-top: 6px;
+  }
+  .scroll-dot::after {
+    content: ''; width: 4px; height: 8px; background: var(--gold); border-radius: 2px;
+    animation: scroll-bounce 1.5s infinite;
+  }
+  @keyframes scroll-bounce { 0%,100% { transform: translateY(0); opacity: 1; } 50% { transform: translateY(8px); opacity: 0.5; } }
+  .hero-stats {
+    position: absolute; bottom: 0; right: 0; left: 0; z-index: 3;
+    display: flex; justify-content: center;
+    background: linear-gradient(to top, rgba(13,27,42,0.95), transparent);
+    padding: 3rem 2rem 1.5rem;
+  }
+  .hero-stats-grid {
+    display: flex; gap: 3rem; max-width: 900px; width: 100%;
+    justify-content: center; flex-wrap: wrap;
+  }
+  .hero-stat { text-align: center; }
+  .hero-stat-num { font-size: 2.2rem; font-weight: 900; color: var(--gold); line-height: 1; }
+  .hero-stat-label { font-size: 12px; color: rgba(255,255,255,0.6); letter-spacing: 1px; margin-top: 4px; }
+
+  /* ── SECTION COMMONS ── */
+  .section { padding: 80px 2rem; }
+  .section-inner { max-width: 1300px; margin: 0 auto; }
+  .section-header { text-align: center; margin-bottom: 4rem; }
+  .section-eyebrow {
+    display: inline-block; color: var(--gold); font-size: 13px; font-weight: 700;
+    letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;
+  }
+  .section-title { font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--text-dark); margin-bottom: 1rem; }
+  .section-sub { font-size: 1.05rem; color: var(--gray-600); max-width: 600px; margin: 0 auto; line-height: 1.8; }
+  .divider { width: 60px; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); margin: 1.5rem auto; border-radius: 2px; }
+
+  /* ── ABOUT ── */
+  #about { background: var(--navy); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+  .about-visual {
+    position: relative; border-radius: 20px; overflow: hidden;
+    background: linear-gradient(135deg, var(--navy-mid), var(--navy-light));
+    min-height: 500px; display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(201,168,76,0.2);
+  }
+  .about-visual-inner { text-align: center; padding: 3rem; }
+  .about-icon { font-size: 5rem; margin-bottom: 1.5rem; opacity: 0.9; }
+  .about-visual-title { color: var(--gold); font-size: 1.6rem; font-weight: 900; margin-bottom: 0.5rem; }
+  .about-visual-sub { color: rgba(255,255,255,0.6); font-size: 0.95rem; }
+  .about-badge-corner {
+    position: absolute; top: 1.5rem; left: 1.5rem;
+    background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 8px; padding: 0.5rem 0.8rem; text-align: center;
+  }
+  .about-badge-corner .num { color: var(--gold); font-size: 1.4rem; font-weight: 900; line-height: 1; }
+  .about-badge-corner .label { color: rgba(255,255,255,0.6); font-size: 11px; }
+  .about-content .section-title { color: var(--white); text-align: right; }
+  .about-content .section-sub { color: rgba(255,255,255,0.7); text-align: right; max-width: 100%; }
+  .about-content .section-eyebrow { text-align: right; display: block; }
+  .about-content .divider { margin-right: 0; margin-left: auto; }
+  .about-features { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+  .about-feature {
+    display: flex; align-items: flex-start; gap: 12px;
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.1);
+    border-radius: 12px; padding: 1rem;
+  }
+  .about-feature-icon { font-size: 1.5rem; flex-shrink: 0; }
+  .about-feature-text h4 { color: var(--gold); font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+  .about-feature-text p { color: rgba(255,255,255,0.5); font-size: 13px; }
+
+  /* ── STATS BAND ── */
+  #stats-band {
+    background: linear-gradient(135deg, var(--gold-dark), var(--gold), var(--gold-light), var(--gold));
+    padding: 3rem 2rem;
+  }
+  .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; max-width: 1200px; margin: 0 auto; text-align: center; }
+  .stat-item .num { font-size: 3rem; font-weight: 900; color: var(--navy); line-height: 1; }
+  .stat-item .plus { font-size: 1.5rem; }
+  .stat-item .label { font-size: 14px; color: rgba(13,27,42,0.7); margin-top: 6px; font-weight: 600; }
+
+  /* ── DIRECTORY / MAP ── */
+  #directory { background: var(--off-white); }
+  .map-container { display: grid; grid-template-columns: 1fr 380px; gap: 2rem; align-items: start; }
+  .map-visual {
+    background: var(--navy); border-radius: 20px; overflow: hidden;
+    border: 1px solid rgba(201,168,76,0.2); min-height: 600px; position: relative;
+  }
+  .map-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(4, 140px);
+    gap: 3px; padding: 3px; height: 600px;
+  }
+  .map-zone {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    cursor: pointer; transition: all 0.25s ease; position: relative; overflow: hidden;
+    border-radius: 6px; padding: 1rem;
+  }
+  .map-zone:hover { transform: scale(1.02); z-index: 2; }
+  .map-zone.active { outline: 2px solid var(--gold); }
+  .map-zone-icon { font-size: 2rem; margin-bottom: 0.4rem; }
+  .map-zone-name { color: var(--white); font-size: 13px; font-weight: 700; text-align: center; line-height: 1.3; }
+  .map-zone-sub { color: rgba(255,255,255,0.5); font-size: 11px; text-align: center; margin-top: 3px; }
+  .mz-main { background: linear-gradient(135deg, rgba(201,168,76,0.3), rgba(201,168,76,0.1)); border: 1px solid rgba(201,168,76,0.3); }
+  .mz-fashion { background: linear-gradient(135deg, rgba(100,50,150,0.4), rgba(80,30,120,0.2)); border: 1px solid rgba(150,80,200,0.3); }
+  .mz-food { background: linear-gradient(135deg, rgba(200,80,50,0.4), rgba(160,50,20,0.2)); border: 1px solid rgba(220,100,60,0.3); }
+  .mz-cinema { background: linear-gradient(135deg, rgba(20,60,120,0.6), rgba(10,30,80,0.4)); border: 1px solid rgba(60,120,200,0.3); }
+  .mz-kids { background: linear-gradient(135deg, rgba(80,160,80,0.4), rgba(40,120,40,0.2)); border: 1px solid rgba(100,180,100,0.3); }
+  .mz-tech { background: linear-gradient(135deg, rgba(40,120,160,0.4), rgba(20,80,120,0.2)); border: 1px solid rgba(60,160,200,0.3); }
+  .mz-wellness { background: linear-gradient(135deg, rgba(160,60,100,0.4), rgba(120,30,70,0.2)); border: 1px solid rgba(200,80,130,0.3); }
+  .mz-biz { background: linear-gradient(135deg, rgba(60,60,60,0.6), rgba(30,30,30,0.4)); border: 1px solid rgba(120,120,120,0.3); }
+  .mz-park { background: linear-gradient(135deg, rgba(40,80,40,0.6), rgba(20,50,20,0.4)); border: 1px solid rgba(80,140,80,0.3); }
+  .mz-span2 { grid-column: span 2; }
+  .map-info-panel {
+    background: var(--white); border-radius: 20px; border: 1px solid var(--gray-200);
+    overflow: hidden; position: sticky; top: 90px;
+  }
+  .panel-header { background: var(--navy); padding: 1.5rem; }
+  .panel-header h3 { color: var(--gold); font-size: 1.2rem; }
+  .panel-header p { color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-top: 4px; }
+  .panel-body { padding: 1.5rem; }
+  .panel-zone-icon { font-size: 3rem; margin-bottom: 1rem; text-align: center; }
+  .panel-zone-name { font-size: 1.4rem; font-weight: 900; color: var(--navy); margin-bottom: 0.5rem; }
+  .panel-zone-desc { color: var(--gray-600); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1.5rem; }
+  .panel-features { display: flex; flex-direction: column; gap: 8px; }
+  .panel-feature { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--text-mid); }
+  .panel-feature::before { content: '✦'; color: var(--gold); font-size: 10px; flex-shrink: 0; }
+  .panel-cta { display: block; text-align: center; background: linear-gradient(135deg, var(--gold), var(--gold-dark)); color: var(--navy); font-weight: 900; padding: 0.8rem; border-radius: 10px; text-decoration: none; margin-top: 1.5rem; font-size: 14px; transition: 0.2s; }
+  .panel-cta:hover { opacity: 0.9; }
+
+  /* ── ZONES SECTIONS ── */
+  .zone-section { padding: 80px 2rem; }
+  .zone-section:nth-child(odd) { background: var(--white); }
+  .zone-section:nth-child(even) { background: var(--off-white); }
+  .zone-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .zone-card {
+    border-radius: 16px; overflow: hidden; transition: all 0.3s ease;
+    border: 1px solid var(--gray-200); background: var(--white);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .zone-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.12); border-color: var(--gold); }
+  .zone-card-header {
+    padding: 2rem; position: relative; overflow: hidden;
+    min-height: 140px; display: flex; flex-direction: column; justify-content: flex-end;
+  }
+  .zone-card-icon { font-size: 2.5rem; position: absolute; top: 1.5rem; right: 1.5rem; opacity: 0.8; }
+  .zone-card-title { font-size: 1.2rem; font-weight: 900; color: var(--white); position: relative; z-index: 1; }
+  .zone-card-body { padding: 1.2rem 1.5rem; }
+  .zone-card-desc { font-size: 0.9rem; color: var(--gray-600); line-height: 1.7; margin-bottom: 1rem; }
+  .zone-card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 50px; }
+  .tag-gold { background: rgba(201,168,76,0.15); color: var(--gold-dark); }
+  .tag-navy { background: rgba(13,27,42,0.08); color: var(--navy); }
+
+  /* Fashion */
+  .z-fashion .zone-card-header { background: linear-gradient(135deg, #4A1080, #8B4FD8); }
+  .z-food .zone-card-header { background: linear-gradient(135deg, #8B2500, #D44000); }
+  .z-cinema .zone-card-header { background: linear-gradient(135deg, #0A1535, #1A3070); }
+  .z-kids .zone-card-header { background: linear-gradient(135deg, #1A6830, #2D9E50); }
+  .z-tech .zone-card-header { background: linear-gradient(135deg, #0A3060, #1560A0); }
+  .z-wellness .zone-card-header { background: linear-gradient(135deg, #6B1040, #B03070); }
+  .z-biz .zone-card-header { background: linear-gradient(135deg, #1A1A1A, #404040); }
+
+  /* ── FOOD COURT ── */
+  #food { background: var(--navy); }
+  #food .section-title { color: var(--white); }
+  #food .section-sub { color: rgba(255,255,255,0.6); }
+  #food .section-eyebrow { color: var(--gold); }
+  .food-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+  .food-card {
+    border-radius: 16px; overflow: hidden;
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(201,168,76,0.15);
+    transition: all 0.3s ease;
+  }
+  .food-card:hover { transform: translateY(-4px); border-color: var(--gold); background: rgba(201,168,76,0.08); }
+  .food-card-header { padding: 1.5rem 1.5rem 1rem; }
+  .food-card-emoji { font-size: 2.5rem; margin-bottom: 0.8rem; }
+  .food-card-title { color: var(--gold); font-size: 1.1rem; font-weight: 900; margin-bottom: 4px; }
+  .food-card-sub { color: rgba(255,255,255,0.5); font-size: 12px; }
+  .food-card-body { padding: 0 1.5rem 1.5rem; }
+  .food-card-desc { color: rgba(255,255,255,0.65); font-size: 0.9rem; line-height: 1.7; }
+
+  /* ── CINEMA ── */
+  #cinema { background: linear-gradient(135deg, #060B14, #0D1B2A, #081220); }
+  #cinema .section-title { color: var(--white); }
+  #cinema .section-sub { color: rgba(255,255,255,0.6); }
+  .cinema-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .cinema-main {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 20px; padding: 2.5rem; position: relative; overflow: hidden;
+  }
+  .cinema-main::before {
+    content: ''; position: absolute; top: -50%; right: -20%;
+    width: 300px; height: 300px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .cinema-hall-type { display: flex; align-items: center; gap: 12px; margin-bottom: 2rem; }
+  .hall-badge {
+    padding: 0.4rem 1rem; border-radius: 50px; font-size: 12px; font-weight: 900;
+    letter-spacing: 1px; text-transform: uppercase;
+  }
+  .hall-imax { background: rgba(201,168,76,0.2); color: var(--gold); border: 1px solid rgba(201,168,76,0.4); }
+  .hall-vip { background: rgba(100,50,150,0.3); color: #C080FF; border: 1px solid rgba(150,80,200,0.4); }
+  .hall-family { background: rgba(50,120,50,0.3); color: #60D080; border: 1px solid rgba(80,160,80,0.4); }
+  .cinema-feature { color: rgba(255,255,255,0.7); font-size: 0.95rem; line-height: 1.8; }
+  .cinema-feature h3 { color: var(--gold); font-size: 1.4rem; margin-bottom: 0.8rem; }
+  .cinema-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
+  .cinema-stat-box { background: rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem; text-align: center; }
+  .cinema-stat-box .n { font-size: 1.8rem; font-weight: 900; color: var(--gold); }
+  .cinema-stat-box .l { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+
+  /* ── EVENTS ── */
+  #events { background: var(--off-white); }
+  .events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+  .event-card {
+    background: var(--white); border-radius: 16px; overflow: hidden;
+    border: 1px solid var(--gray-200); transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  .event-card:hover { transform: translateY(-4px); box-shadow: 0 15px 40px rgba(0,0,0,0.1); border-color: var(--gold); }
+  .event-banner { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 4rem; position: relative; }
+  .event-banner-label {
+    position: absolute; bottom: 0; right: 0; left: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+    padding: 1rem; color: var(--white); font-size: 0.85rem; font-weight: 700;
+  }
+  .event-body { padding: 1.5rem; }
+  .event-date { display: flex; align-items: center; gap: 8px; color: var(--gold); font-size: 13px; font-weight: 700; margin-bottom: 0.8rem; }
+  .event-title { font-size: 1.1rem; font-weight: 900; color: var(--text-dark); margin-bottom: 0.5rem; }
+  .event-desc { font-size: 0.88rem; color: var(--gray-600); line-height: 1.6; }
+  .event-banner-summer { background: linear-gradient(135deg, #F97316, #EF4444, #EC4899); }
+  .event-banner-ramadan { background: linear-gradient(135deg, #1A3070, #2D4A9A, #C9A84C); }
+  .event-banner-kids { background: linear-gradient(135deg, #10B981, #3B82F6, #8B5CF6); }
+  .event-banner-business { background: linear-gradient(135deg, #1F2937, #374151, #C9A84C); }
+
+  /* ── INVESTMENT ── */
+  #investment { background: var(--navy); }
+  #investment .section-title { color: var(--white); }
+  #investment .section-sub { color: rgba(255,255,255,0.6); }
+  .investment-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+  .invest-card {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.15);
+    border-radius: 16px; padding: 1.5rem; margin-bottom: 1rem; transition: 0.2s;
+  }
+  .invest-card:hover { border-color: var(--gold); background: rgba(201,168,76,0.06); }
+  .invest-card h4 { color: var(--gold); font-size: 1rem; font-weight: 900; margin-bottom: 6px; }
+  .invest-card p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; }
+  .invest-card .area { font-size: 12px; color: rgba(201,168,76,0.7); margin-top: 8px; font-weight: 700; }
+  .invest-form { background: var(--white); border-radius: 20px; padding: 2rem; }
+  .invest-form h3 { color: var(--navy); font-size: 1.3rem; font-weight: 900; margin-bottom: 0.5rem; }
+  .invest-form p { color: var(--gray-600); font-size: 0.9rem; margin-bottom: 1.5rem; }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label { display: block; font-size: 13px; font-weight: 700; color: var(--text-mid); margin-bottom: 6px; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 0.7rem 1rem; border: 1.5px solid var(--gray-200); border-radius: 10px;
+    font-size: 14px; font-family: 'Cairo', sans-serif; color: var(--text-dark);
+    background: var(--off-white); transition: 0.2s; outline: none;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--gold); background: var(--white); }
+  .form-group textarea { min-height: 90px; resize: vertical; }
+  .form-submit {
+    width: 100%; background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--navy); border: none; padding: 0.9rem; border-radius: 10px;
+    font-size: 15px; font-weight: 900; cursor: pointer; font-family: 'Cairo', sans-serif;
+    transition: 0.2s;
+  }
+  .form-submit:hover { opacity: 0.9; }
+
+  /* ── SERVICES ── */
+  #services { background: var(--off-white); }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+  .service-item {
+    background: var(--white); border-radius: 14px; padding: 1.5rem; text-align: center;
+    border: 1px solid var(--gray-200); transition: 0.3s;
+  }
+  .service-item:hover { border-color: var(--gold); box-shadow: 0 8px 24px rgba(201,168,76,0.15); transform: translateY(-3px); }
+  .service-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+  .service-name { font-size: 14px; font-weight: 700; color: var(--text-dark); margin-bottom: 4px; }
+  .service-desc { font-size: 12px; color: var(--gray-600); line-height: 1.5; }
+
+  /* ── PARKING ── */
+  #parking { background: var(--navy); }
+  #parking .section-title { color: var(--white); }
+  #parking .section-sub { color: rgba(255,255,255,0.6); }
+  .parking-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+  .parking-card {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(201,168,76,0.15);
+    border-radius: 16px; padding: 2rem; text-align: center; transition: 0.3s;
+  }
+  .parking-card:hover { border-color: var(--gold); background: rgba(201,168,76,0.08); }
+  .parking-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+  .parking-title { color: var(--gold); font-size: 1.1rem; font-weight: 900; margin-bottom: 0.5rem; }
+  .parking-desc { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--white); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .contact-info h3 { font-size: 1.8rem; font-weight: 900; color: var(--navy); margin-bottom: 1rem; }
+  .contact-info p { color: var(--gray-600); font-size: 0.95rem; line-height: 1.7; margin-bottom: 2rem; }
+  .contact-items { display: flex; flex-direction: column; gap: 1rem; }
+  .contact-item { display: flex; align-items: flex-start; gap: 1rem; }
+  .contact-item-icon {
+    width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+  }
+  .contact-item-text h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 2px; }
+  .contact-item-text p { font-size: 13px; color: var(--gray-600); }
+  .contact-map-placeholder {
+    background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+    border-radius: 16px; height: 280px; display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(201,168,76,0.2); margin-top: 1.5rem; text-align: center; padding: 2rem;
+  }
+  .contact-map-placeholder p { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+  .contact-map-placeholder .map-icon { font-size: 3rem; margin-bottom: 0.8rem; }
+  .social-links { display: flex; gap: 0.8rem; margin-top: 1.5rem; }
+  .social-btn {
+    width: 44px; height: 44px; border-radius: 10px; border: 1.5px solid var(--gray-200);
+    display: flex; align-items: center; justify-content: center; text-decoration: none;
+    font-size: 1.1rem; transition: 0.2s; color: var(--gray-600);
+    background: var(--off-white);
+  }
+  .social-btn:hover { border-color: var(--gold); color: var(--gold); background: rgba(201,168,76,0.08); }
+  .whatsapp-btn {
+    display: flex; align-items: center; gap: 10px; padding: 0.8rem 1.5rem;
+    background: #25D366; color: white; border-radius: 50px; text-decoration: none;
+    font-size: 14px; font-weight: 700; transition: 0.2s; margin-top: 1rem;
+  }
+  .whatsapp-btn:hover { background: #1FAD55; transform: translateY(-1px); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #060B10; border-top: 1px solid rgba(201,168,76,0.2);
+    padding: 4rem 2rem 2rem;
+  }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; max-width: 1300px; margin: 0 auto; }
+  .footer-about h3 { color: var(--gold); font-size: 1.3rem; font-weight: 900; margin-bottom: 1rem; }
+  .footer-about p { color: rgba(255,255,255,0.5); font-size: 0.9rem; line-height: 1.7; }
+  .footer-col h4 { color: var(--gold); font-size: 14px; font-weight: 700; letter-spacing: 1px; margin-bottom: 1rem; }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 8px; }
+  .footer-col ul li a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 13px; transition: 0.2s; }
+  .footer-col ul li a:hover { color: var(--gold); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08); margin-top: 3rem; padding-top: 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+    max-width: 1300px; margin: 3rem auto 0; flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-bottom p { color: rgba(255,255,255,0.3); font-size: 12px; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+  .animate-on-scroll { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .animate-on-scroll.visible { opacity: 1; transform: translateY(0); }
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+  .delay-4 { transition-delay: 0.4s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .about-visual { min-height: 300px; order: -1; }
+    .cinema-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .investment-grid { grid-template-columns: 1fr; }
+    .map-container { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-stats-grid { gap: 1.5rem; }
+    .hero-stat-num { font-size: 1.6rem; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .about-features { grid-template-columns: 1fr; }
+    .map-grid { grid-template-rows: repeat(6, 100px); }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .section { padding: 60px 1.5rem; }
+  }
+  @media (max-width: 480px) {
+    .hero-buttons { flex-direction: column; align-items: center; }
+    .hero-stats-grid { gap: 1rem; }
+    .stats-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .stat-item .num { font-size: 2rem; }
+  }
+
+  /* ── DARK MODE TOGGLE ── */
+  .theme-toggle {
+    position: fixed; bottom: 2rem; left: 2rem; z-index: 999;
+    width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--gold);
+    background: var(--navy); color: var(--gold); font-size: 1.2rem;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    transition: 0.2s; box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+  .theme-toggle:hover { background: var(--gold); color: var(--navy); }
+
+  /* ── NOTIFICATION TOAST ── */
+  #toast {
+    position: fixed; bottom: 2rem; right: 2rem; z-index: 9999;
+    background: var(--navy); color: var(--gold); border: 1px solid var(--gold);
+    border-radius: 10px; padding: 1rem 1.5rem; font-size: 14px; font-weight: 700;
+    transform: translateY(100px); opacity: 0; transition: 0.3s; max-width: 300px;
+  }
+  #toast.show { transform: translateY(0); opacity: 1; }
+
+  body.dark-mode { background: #0A0E15; color: #E8E0D0; }
+  body.dark-mode .zone-section:nth-child(odd),
+  body.dark-mode #services,
+  body.dark-mode #events,
+  body.dark-mode #directory { background: #0D1220; }
+  body.dark-mode .zone-section:nth-child(even),
+  body.dark-mode #contact { background: #0A0E15; }
+  body.dark-mode .zone-card, body.dark-mode .event-card { background: #141B27; border-color: rgba(201,168,76,0.2); }
+  body.dark-mode .zone-card-desc, body.dark-mode .event-desc { color: rgba(255,255,255,0.6); }
+  body.dark-mode .zone-card-title-text { color: #E8E0D0; }
+  body.dark-mode .panel-zone-name { color: #E8E0D0; }
+  body.dark-mode .map-info-panel { background: #141B27; border-color: rgba(201,168,76,0.2); }
+  body.dark-mode .service-item { background: #141B27; border-color: rgba(201,168,76,0.2); }
+  body.dark-mode .service-name { color: #E8E0D0; }
+  body.dark-mode .contact-info h3, body.dark-mode .section-title { color: #E8E0D0; }
+  body.dark-mode .contact-item-text h4 { color: #E8E0D0; }
+  body.dark-mode .invest-form { background: #141B27; }
+  body.dark-mode .invest-form h3 { color: #E8E0D0; }
+  body.dark-mode .form-group input, body.dark-mode .form-group select, body.dark-mode .form-group textarea {
+    background: #1A2234; border-color: rgba(201,168,76,0.2); color: #E8E0D0;
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="القائمة الرئيسية">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" aria-label="وادي النطرون جراند مول - الرئيسية">
+      <div class="nav-logo-icon">و</div>
+      <div class="nav-logo-text">
+        <div class="ar">وادي النطرون جراند مول</div>
+        <div class="en">Wadi El Natrun Grand Mall</div>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#about">عن المول</a></li>
+      <li><a href="#directory">الدليل</a></li>
+      <li><a href="#food">المطاعم</a></li>
+      <li><a href="#cinema">السينما</a></li>
+      <li><a href="#events">الفعاليات</a></li>
+      <li><a href="#investment">الاستثمار</a></li>
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#contact" class="nav-cta">كلمنا</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" role="menu">
+    <a href="#about" role="menuitem">عن المول</a>
+    <a href="#directory" role="menuitem">الدليل التفاعلي</a>
+    <a href="#food" role="menuitem">المطاعم والكافيهات</a>
+    <a href="#cinema" role="menuitem">السينما</a>
+    <a href="#events" role="menuitem">الفعاليات</a>
+    <a href="#investment" role="menuitem">الاستثمار</a>
+    <a href="#services" role="menuitem">الخدمات</a>
+    <a href="#contact" role="menuitem">كلمنا</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════════════ -->
+<section id="hero" aria-label="الصفحة الرئيسية">
+  <div class="hero-video-bg"></div>
+  <div class="hero-geo"></div>
+  <div class="hero-particles" id="particles" aria-hidden="true"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge" aria-label="وادي النطرون - مصر">
+      <span>وادي النطرون · مصر · ٢٠٢٥</span>
+    </div>
+    <h1 class="hero-title">
+      أكبر وجهة للتسوق<br>
+      <span class="gold-text">والترفيه في وادي النطرون</span>
+    </h1>
+    <p class="hero-subtitle">
+      مش مجرد مول... دي تجربة كاملة فيها تسوق ومطاعم وكافيهات وترفيه وخدمات لكل أفراد العيلة. مكان هتحبوا ترجعوا له تاني وتالت.
+    </p>
+    <div class="hero-buttons">
+      <a href="#directory" class="btn-primary">🗺️ استكشف المول</a>
+      <a href="#food" class="btn-outline">🍽️ المطاعم</a>
+      <a href="#cinema" class="btn-outline">🎬 السينما</a>
+      <a href="#contact" class="btn-outline">📞 كلمنا</a>
+    </div>
+  </div>
+
+  <div class="hero-stats" aria-label="أرقام المول">
+    <div class="hero-stats-grid">
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-target="250">0</div>
+        <div class="hero-stat-label">محل تجاري</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-target="80">0</div>
+        <div class="hero-stat-label">مطعم وكافيه</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-target="12">0</div>
+        <div class="hero-stat-label">قاعة سينما</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-target="3000">0</div>
+        <div class="hero-stat-label">موقف سيارات</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-target="150000">0</div>
+        <div class="hero-stat-label">م² مساحة</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-indicator" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})" aria-label="اسكرول لأسفل">
+    <div class="scroll-dot"></div>
+    <span>اسكرول</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-badge-corner">
+          <div class="num">٢٠٢٥</div>
+          <div class="label">سنة الافتتاح</div>
+        </div>
+        <div class="about-visual-inner">
+          <div class="about-icon">🏙️</div>
+          <div class="about-visual-title">وادي النطرون جراند مول</div>
+          <div class="about-visual-sub">رمز التميز التجاري في قلب وادي النطرون</div>
+        </div>
+      </div>
+
+      <div class="about-content animate-on-scroll">
+        <span class="section-eyebrow">عن المول</span>
+        <h2 class="section-title" id="about-title">معمولنا للناس اللي بتحب المكان المختلف</h2>
+        <div class="divider"></div>
+        <p class="section-sub">
+          وادي النطرون جراند مول معمول علشان يبقى المكان اللي الناس تحب تروحه سواء للتسوق أو الخروجات أو حتى الشغل والاجتماعات. حلمنا كان نجيب لوادي النطرون تجربة عالمية بروح مصرية، ونحط في المكان ده مول مش بس للتسوق، ده مكان للحياة كلها.
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon">📍</div>
+            <div class="about-feature-text">
+              <h4>الموقع</h4>
+              <p>قلب وادي النطرون — على الطريق الصحراوي الغربي</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🏗️</div>
+            <div class="about-feature-text">
+              <h4>المساحة الإجمالية</h4>
+              <p>١٥٠,٠٠٠ متر مربع من التجربة الكاملة</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">👥</div>
+            <div class="about-feature-text">
+              <h4>الطاقة الاستيعابية</h4>
+              <p>أكتر من ٢٠,٠٠٠ زائر يوميًا</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🏪</div>
+            <div class="about-feature-text">
+              <h4>عدد المحلات</h4>
+              <p>٢٥٠+ محل تجاري في كل التخصصات</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🌿</div>
+            <div class="about-feature-text">
+              <h4>استدامة بيئية</h4>
+              <p>تصميم موفر للطاقة مع مساحات خضراء</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">♿</div>
+            <div class="about-feature-text">
+              <h4>إمكانية الوصول</h4>
+              <p>مناسب لكل الناس، فيه تسهيلات لذوي الهمم</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     STATS BAND
+══════════════════════════════════════════════════════════ -->
+<div id="stats-band" role="region" aria-label="إحصائيات المول">
+  <div class="stats-grid">
+    <div class="stat-item animate-on-scroll">
+      <div class="num">١٥٠<span class="plus">ألف</span></div>
+      <div class="label">متر مربع مساحة</div>
+    </div>
+    <div class="stat-item animate-on-scroll delay-1">
+      <div class="num">٢٥٠<span class="plus">+</span></div>
+      <div class="label">محل تجاري متنوع</div>
+    </div>
+    <div class="stat-item animate-on-scroll delay-2">
+      <div class="num">٤</div>
+      <div class="label">طوابق من الترفيه</div>
+    </div>
+    <div class="stat-item animate-on-scroll delay-3">
+      <div class="num">٣٦٥</div>
+      <div class="label">يوم في السنة مفتوح</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     INTERACTIVE DIRECTORY
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="directory" aria-labelledby="dir-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الدليل التفاعلي</span>
+      <h2 class="section-title" id="dir-title">اعرف المول من الخريطة</h2>
+      <div class="divider"></div>
+      <p class="section-sub">اضغط على أي منطقة في الخريطة وهتلاقي كل التفاصيل عنها</p>
+    </div>
+
+    <div class="map-container">
+      <div class="map-visual" role="region" aria-label="خريطة المول التفاعلية">
+        <div class="map-grid" id="mapGrid">
+          <div class="map-zone mz-main mz-span2" onclick="showZoneInfo('entrance')" data-zone="entrance" tabindex="0" role="button" aria-label="المدخل الرئيسي">
+            <div class="map-zone-icon">🏛️</div>
+            <div class="map-zone-name">المدخل الرئيسي</div>
+            <div class="map-zone-sub">الواجهة الزجاجية الفاخرة</div>
+          </div>
+          <div class="map-zone mz-cinema" onclick="showZoneInfo('cinema')" data-zone="cinema" tabindex="0" role="button" aria-label="مجمع السينما">
+            <div class="map-zone-icon">🎬</div>
+            <div class="map-zone-name">مجمع السينما</div>
+            <div class="map-zone-sub">١٢ قاعة عرض</div>
+          </div>
+          <div class="map-zone mz-fashion" onclick="showZoneInfo('fashion')" data-zone="fashion" tabindex="0" role="button" aria-label="منطقة الأزياء">
+            <div class="map-zone-icon">👗</div>
+            <div class="map-zone-name">منطقة الأزياء</div>
+            <div class="map-zone-sub">موضة وأكسسوارات</div>
+          </div>
+          <div class="map-zone mz-main" onclick="showZoneInfo('atrium')" data-zone="atrium" tabindex="0" role="button" aria-label="الأتريوم المركزي">
+            <div class="map-zone-icon">⛲</div>
+            <div class="map-zone-name">الأتريوم المركزي</div>
+            <div class="map-zone-sub">نافورة وعروض</div>
+          </div>
+          <div class="map-zone mz-tech" onclick="showZoneInfo('tech')" data-zone="tech" tabindex="0" role="button" aria-label="منطقة الإلكترونيات">
+            <div class="map-zone-icon">📱</div>
+            <div class="map-zone-name">الإلكترونيات</div>
+            <div class="map-zone-sub">تكنولوجيا وأجهزة</div>
+          </div>
+          <div class="map-zone mz-food mz-span2" onclick="showZoneInfo('food')" data-zone="food" tabindex="0" role="button" aria-label="فود كورت">
+            <div class="map-zone-icon">🍽️</div>
+            <div class="map-zone-name">فود كورت</div>
+            <div class="map-zone-sub">٨٠+ مطعم وكافيه</div>
+          </div>
+          <div class="map-zone mz-kids" onclick="showZoneInfo('kids')" data-zone="kids" tabindex="0" role="button" aria-label="منطقة الأطفال">
+            <div class="map-zone-icon">🎠</div>
+            <div class="map-zone-name">زون الأطفال</div>
+            <div class="map-zone-sub">ترفيه وألعاب</div>
+          </div>
+          <div class="map-zone mz-wellness" onclick="showZoneInfo('wellness')" data-zone="wellness" tabindex="0" role="button" aria-label="الصحة والعافية">
+            <div class="map-zone-icon">💆</div>
+            <div class="map-zone-name">الصحة والعافية</div>
+            <div class="map-zone-sub">سبا وجيم وعيادة</div>
+          </div>
+          <div class="map-zone mz-biz" onclick="showZoneInfo('business')" data-zone="business" tabindex="0" role="button" aria-label="مركز الأعمال">
+            <div class="map-zone-icon">💼</div>
+            <div class="map-zone-name">مركز الأعمال</div>
+            <div class="map-zone-sub">اجتماعات وشغل</div>
+          </div>
+          <div class="map-zone mz-park" onclick="showZoneInfo('parking')" data-zone="parking" tabindex="0" role="button" aria-label="الجراج الذكي">
+            <div class="map-zone-icon">🚗</div>
+            <div class="map-zone-name">الجراج الذكي</div>
+            <div class="map-zone-sub">٣٠٠٠ موقف</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-info-panel" id="infoPanel">
+        <div class="panel-header">
+          <h3>الدليل التفاعلي</h3>
+          <p>اختار منطقة من الخريطة</p>
+        </div>
+        <div class="panel-body" id="panelBody">
+          <div style="text-align:center; padding: 2rem; color: #A09880;">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">👆</div>
+            <p style="font-size:0.9rem;">اضغط على أي منطقة في الخريطة اللي على الشمال وهيطلعلك كل التفاصيل هنا</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FASHION DISTRICT
+══════════════════════════════════════════════════════════ -->
+<section class="zone-section" id="fashion" aria-labelledby="fashion-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الطابق الأول</span>
+      <h2 class="section-title" id="fashion-title">منطقة الأزياء والموضة</h2>
+      <div class="divider"></div>
+      <p class="section-sub">هتلاقي كل اللي محتاجه من أشهر الماركات المحلية والعالمية في مكان واحد</p>
+    </div>
+    <div class="zone-grid">
+      <div class="zone-card z-fashion animate-on-scroll">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">👔</div>
+          <div class="zone-card-title">أزياء الرجالة</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">عندنا كل حاجة للراجل العصري — من الكاجوال اليومي للملابس الرسمية والسبور. ماركات زي Zara Man، و H&M، وCedar, وكمان محلات مصرية متخصصة في الخياطة الراقية. اختارات بتناسب كل الأذواق والمناسبات.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">٢٥+ محل</span>
+            <span class="tag tag-navy">الطابق الأول</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-fashion animate-on-scroll delay-1">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">👗</div>
+          <div class="zone-card-title">أزياء السيدات</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">منطقة مخصوصة للسيدة العصرية — من الموضة اليومية لأفخم الفساتين والعبايات الراقية. هتلاقي أكتر من ٣٠ ماركة متخصصة في ملابس السيدات مع أحدث صيحات الموضة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">٣٠+ ماركة</span>
+            <span class="tag tag-navy">طابق ١ و٢</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-fashion animate-on-scroll delay-2">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">👶</div>
+          <div class="zone-card-title">أزياء الأطفال</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">كل حاجة لصغارك من الملابس اليومية للمناسبات. ماركات متخصصة في الأطفال من الولادة لسن ١٦ سنة، مع تشكيلات موسمية متجددة وأسعار مناسبة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">١٥+ ماركة</span>
+            <span class="tag tag-navy">الطابق الثاني</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-fashion animate-on-scroll delay-3">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">👟</div>
+          <div class="zone-card-title">الأحذية والشنط</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">أكبر تشكيلة أحذية وحقائب في المنطقة كلها. من الأحذية الكاجوال للسبور للرسمية، مع أحدث الشنط والأكسسوارات من أشهر الماركات.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">٢٠+ محل</span>
+            <span class="tag tag-navy">طوابق ١-٣</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-fashion animate-on-scroll delay-1">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">⌚</div>
+          <div class="zone-card-title">الأكسسوارات والمجوهرات</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">من الساعات الفاخرة للمجوهرات الراقية والأكسسوارات الأنيقة. هتلاقي محلات متخصصة بتقدم تجربة تسوق مميزة مع خدمة شخصية راقية.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">فاخر ورقي</span>
+            <span class="tag tag-navy">الطابق الثاني</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-fashion animate-on-scroll delay-2">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🏃</div>
+          <div class="zone-card-title">الملابس الرياضية</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">كل حاجة للرياضة في مكان واحد — Nike, Adidas, Puma, وأكتر. ملابس رياضية لكل الأنشطة من الجيم للسباحة للجري الخارجي.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">ماركات عالمية</span>
+            <span class="tag tag-navy">الطابق الأول</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     ELECTRONICS
+══════════════════════════════════════════════════════════ -->
+<section class="zone-section" id="tech" aria-labelledby="tech-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الطابق الثالث</span>
+      <h2 class="section-title" id="tech-title">منطقة التكنولوجيا والإلكترونيات</h2>
+      <div class="divider"></div>
+      <p class="section-sub">أحدث الأجهزة والتكنولوجيا تحت سقف واحد — للمحترفين وللعيلة كمان</p>
+    </div>
+    <div class="zone-grid">
+      <div class="zone-card z-tech animate-on-scroll">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">📱</div>
+          <div class="zone-card-title">الموبايلات والتابلت</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">أحدث الموبايلات والتابلت من Apple, Samsung, Xiaomi, وكل الماركات الكبيرة. فيه تجربة مباشرة للأجهزة قبل الشراء مع خبراء متخصصين هيساعدوك تختار الصح.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">كل الماركات</span>
+            <span class="tag tag-navy">جرّب قبل تشتري</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-tech animate-on-scroll delay-1">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">💻</div>
+          <div class="zone-card-title">الكمبيوتر واللابتوب</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">كمبيوترات لكل الاستخدامات — من اللابتوبات الطلابية للمحطات المحترفة لأجهزة الديزاين والجرافيك. خبراء بيساعدوك تختار الجهاز المناسب لشغلك.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">للمحترفين</span>
+            <span class="tag tag-navy">خبراء متخصصين</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-tech animate-on-scroll delay-2">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🎮</div>
+          <div class="zone-card-title">الجيمنج والألعاب</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">مساحة متخصصة لعشاق الألعاب — PlayStation, Xbox, Nintendo, وكل ملحقات الجيمنج. مع ركن لتجربة الألعاب الجديدة قبل ما تشتريها.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">جرّب الألعاب</span>
+            <span class="tag tag-navy">ماركات عالمية</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-tech animate-on-scroll delay-3">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🏠</div>
+          <div class="zone-card-title">المنزل الذكي</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">كل ما يخص الـ Smart Home في مكان واحد — شاشات, مكيفات ذكية, إضاءة أتوماتيك, كاميرات أمان, وأجهزة منزلية متصلة بالإنترنت.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">تكنولوجيا المستقبل</span>
+            <span class="tag tag-navy">تركيب وضمان</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOD COURT
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="food" aria-labelledby="food-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الطابق الأرضي والأول</span>
+      <h2 class="section-title" id="food-title">المطاعم والكافيهات</h2>
+      <div class="divider" style="background: linear-gradient(90deg, var(--gold), #FF9500);"></div>
+      <p class="section-sub" style="color:rgba(255,255,255,0.6);">٨٠+ مطعم وكافيه من كل أنحاء العالم — هتلاقي اللي يجنن من مطبخ مصري لإيطالي ليابانی وأكتر</p>
+    </div>
+    <div class="food-grid">
+      <div class="food-card animate-on-scroll">
+        <div class="food-card-header">
+          <div class="food-card-emoji">🥙</div>
+          <div class="food-card-title">المطبخ المصري الأصيل</div>
+          <div class="food-card-sub">١٥+ مطعم مصري متخصص</div>
+        </div>
+        <div class="food-card-body">
+          <p class="food-card-desc">أكل مصري زي ما اتربينا عليه. من الكشري والفول والطعمية للكبابجي الحقيقي والمشويات المصرية. ريحة البيت في قلب المول — مطاعم بتقدم أكل بيتي بتجربة راقية.</p>
+        </div>
+      </div>
+      <div class="food-card animate-on-scroll delay-1">
+        <div class="food-card-header">
+          <div class="food-card-emoji">🍕</div>
+          <div class="food-card-title">المطبخ الإيطالي</div>
+          <div class="food-card-sub">بيتزا وباستا طازجة</div>
+        </div>
+        <div class="food-card-body">
+          <p class="food-card-desc">بيتزا مطبوخة على الطريقة الإيطالية الأصلية في أفران حجرية حقيقية. باستا طازجة محضّرة يوميًا. تجربة إيطالية حقيقية ما تحتاجش تسافر عشانها.</p>
+        </div>
+      </div>
+      <div class="food-card animate-on-scroll delay-2">
+        <div class="food-card-header">
+          <div class="food-card-emoji">🍱</div>
+          <div class="food-card-title">المطبخ الآسيوي</div>
+          <div class="food-card-sub">ياباني وصيني وتايلاندي</div>
+        </div>
+        <div class="food-card-body">
+          <p class="food-card-desc">سوشي طازج يوميًا، راميين أصلي، ديم سام، ونودلز آسيوية بكل أنواعها. شيفات متخصصين جابوا طعم آسيا الحقيقي لوادي النطرون.</p>
+        </div>
+      </div>
+      <div class="food-card animate-on-scroll delay-3">
+        <div class="food-card-header">
+          <div class="food-card-emoji">🍔</div>
+          <div class="food-card-title">الفاست فود والبرجر</div>
+          <div class="food-card-sub">ماركات عالمية ومحلية</div>
+        </div>
+        <div class="food-card-body">
+          <p class="food-card-desc">كل الماركات العالمية المعروفة زي ماكدونالدز وبيتزاهت وKFC، مع أحسن البرجر المحلي. سريعين، لذيذين، ومناسبين لكل أفراد العيلة.</p>
+        </div>
+      </div>
+      <div class="food-card animate-on-scroll">
+        <div class="food-card-header">
+          <div class="food-card-emoji">☕</div>
+          <div class="food-card-title">الكافيهات الراقية</div>
+          <div class="food-card-sub">٢٠+ كافيه متنوع</div>
+        </div>
+        <div class="food-card-body">
+          <p class="food-card-desc">من ستاربكس لكافيهات محلية عندها قصتها الخاصة. اتفضل، اشرب قهوتك، وأنت شايل منظر جميل. مناسب للاجتماعات والشغل والوقت الهادي.</p>
+        </div>
+      </div>
+      <div class="food-card animate-on-scroll delay-1">
+        <div class="food-card-header">
+          <div class="food-card-emoji">🎂</div>
+          <div class="food-card-title">الحلويات والآيس كريم</div>
+          <div class="food-card-sub">حلاوة زيادة دايمًا</div>
+        </div>
+        <div class="food-card-body">
+          <p class="food-card-desc">كنافة، بقلاوة، وحلويات شرقية أصيلة من جنب لبنانی وسوري. آيس كريم اكتر من ٥٠ نكهة. كيك وأحلى الديزرت من أشهر المحلات.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: 2.5rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(201,168,76,0.2); border-radius: 16px; padding: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; text-align: center;" class="animate-on-scroll">
+      <div>
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🌿</div>
+        <div style="color: var(--gold); font-weight: 700; font-size: 14px;">تناول في الهواء الطلق</div>
+        <div style="color: rgba(255,255,255,0.5); font-size: 12px; margin-top: 4px;">تراسات خارجية مع تكييف طبيعي</div>
+      </div>
+      <div>
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">👨‍👩‍👧‍👦</div>
+        <div style="color: var(--gold); font-weight: 700; font-size: 14px;">كراسي الأطفال</div>
+        <div style="color: rgba(255,255,255,0.5); font-size: 12px; margin-top: 4px;">فيه high chairs لكل الكافيهات</div>
+      </div>
+      <div>
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">♿</div>
+        <div style="color: var(--gold); font-weight: 700; font-size: 14px;">مداخل ميسّرة</div>
+        <div style="color: rgba(255,255,255,0.5); font-size: 12px; margin-top: 4px;">مناسب لذوي الهمم</div>
+      </div>
+      <div>
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">📱</div>
+        <div style="color: var(--gold); font-weight: 700; font-size: 14px;">أوردر أونلاين</div>
+        <div style="color: rgba(255,255,255,0.5); font-size: 12px; margin-top: 4px;">اطلب من موبايلك وتسلّم</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     CINEMA
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="cinema" aria-labelledby="cinema-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow" style="color: var(--gold);">الطابق الرابع</span>
+      <h2 class="section-title" id="cinema-title">مجمع السينما المتكامل</h2>
+      <div class="divider"></div>
+      <p class="section-sub" style="color:rgba(255,255,255,0.6);">تجربة سينما عالمية — صوت ضخم، صورة نقية، وراحة مش هتلاقيها في أي مكان تاني</p>
+    </div>
+    <div class="cinema-grid">
+      <div class="cinema-main animate-on-scroll">
+        <div class="cinema-hall-type">
+          <span class="hall-badge hall-imax">IMAX</span>
+          <span class="hall-badge hall-vip">VIP</span>
+          <span class="hall-badge hall-family">Family</span>
+        </div>
+        <div class="cinema-feature">
+          <h3>🎬 تجربة سينما ما تتعادلش</h3>
+          <p>
+            مجمع السينما في وادي النطرون جراند مول هو أضخم مجمع سينما في المنطقة بكاملها. ١٢ قاعة عرض متنوعة بين IMAX وVIP وFamily Halls — كل قاعة مصممة علشان تديك تجربة مختلفة ومميزة. الصوت Dolby Atmos، الصورة 4K Crystal Clear، والمقاعد راحة فوق الخيال.
+          </p>
+        </div>
+        <div class="cinema-stats">
+          <div class="cinema-stat-box"><div class="n">١٢</div><div class="l">قاعة عرض</div></div>
+          <div class="cinema-stat-box"><div class="n">٢</div><div class="l">قاعة IMAX</div></div>
+          <div class="cinema-stat-box"><div class="n">٤</div><div class="l">قاعة VIP</div></div>
+          <div class="cinema-stat-box"><div class="n">٢٥٠٠</div><div class="l">مقعد إجمالي</div></div>
+        </div>
+      </div>
+      <div class="animate-on-scroll delay-2">
+        <div class="cinema-main" style="margin-bottom: 1.5rem;">
+          <div class="cinema-feature">
+            <h3>🍿 منطقة السناكس والانتظار</h3>
+            <p>قبل ما تدخل العرض، عندك ركن سناكس متكامل بيقدم بوشار بنكهات كتير، نقانق، ساندويتشات، وعصاير طازجة. ومنطقة انتظار مريحة فيها جلوس راقي وشاشات عرض للبرومو والعروض الجاية.</p>
+          </div>
+        </div>
+        <div class="cinema-main">
+          <div class="cinema-feature">
+            <h3>🎟️ حجز أونلاين سهل</h3>
+            <p>احجز تذكرتك من موبايلك في ثواني. اختار مكانك في القاعة، ادفع أونلاين، وسكان الباركود عند الدخول. مفيش وقوف في طوابير ومفيش ضياع وقت — كل حاجة أونلاين وسلسة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     KIDS ZONE
+══════════════════════════════════════════════════════════ -->
+<section class="zone-section" id="kids" aria-labelledby="kids-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الطابق الثاني</span>
+      <h2 class="section-title" id="kids-title">زون الأطفال والعيلة</h2>
+      <div class="divider"></div>
+      <p class="section-sub">مساحة مخصوصة للصغار بتضمن وقت ممتع وآمن وتعليمي في نفس الوقت</p>
+    </div>
+    <div class="zone-grid">
+      <div class="zone-card z-kids animate-on-scroll">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🛝</div>
+          <div class="zone-card-title">منطقة العب الداخلية</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">ملاعب داخلية ضخمة مصممة للأطفال من ٢ لـ ١٢ سنة. زلاقات ضخمة، بيوت متعددة الأدوار، حمام كرات، وألعاب حركية آمنة ١٠٠%. مكان الأطفال هيحبوه أكتر من البيت!</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">آمن ومأمون</span>
+            <span class="tag tag-navy">٢-١٢ سنة</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-kids animate-on-scroll delay-1">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🕹️</div>
+          <div class="zone-card-title">منطقة الأركيد والألعاب</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">أحدث ماكينات الأركيد والألعاب الإلكترونية — ألعاب سباق، ألعاب إطلاق نار، ألعاب VR، وكتير أوي. اكسب نقاط واستبدلها بجوايز حلوة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">جوايز وجوائز</span>
+            <span class="tag tag-navy">لكل الأعمار</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-kids animate-on-scroll delay-2">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🎨</div>
+          <div class="zone-card-title">الأنشطة التعليمية</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">ورش فن ورسم، ألعاب علمية، ومساحة STEM للأطفال المولعين بالعلوم. برامج تعليمية موسمية وورش متخصصة تنمّي مواهب الأطفال في بيئة ممتعة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">ممتع وتعليمي</span>
+            <span class="tag tag-navy">ورش أسبوعية</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-kids animate-on-scroll delay-3">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🎂</div>
+          <div class="zone-card-title">حفلات أعياد الميلاد</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">احتفل بعيد ميلاد طفلك بأحلى طريقة — قاعات مخصصة للحفلات مع ديكور، كيك، وقاعة ألعاب. فريق متخصص هيتولى كل حاجة وانت مش قلقان على حاجة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">تجربة لا تنسى</span>
+            <span class="tag tag-navy">احجز مسبقًا</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     BUSINESS HUB
+══════════════════════════════════════════════════════════ -->
+<section class="zone-section" id="business" aria-labelledby="biz-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الطابق الثالث</span>
+      <h2 class="section-title" id="biz-title">مركز الأعمال</h2>
+      <div class="divider"></div>
+      <p class="section-sub">بيئة عمل احترافية في قلب المول — للاجتماعات والشغل الحر والمؤتمرات</p>
+    </div>
+    <div class="zone-grid">
+      <div class="zone-card z-biz animate-on-scroll">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🤝</div>
+          <div class="zone-card-title">غرف الاجتماعات</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">غرف اجتماعات مجهزة بأحدث تكنولوجيا العروض التقديمية — شاشات ذكية، فيديو كونفرنس عالي الجودة، وإنترنت فائق السرعة. متاحة بالساعة أو اليوم.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">تكنولوجيا متقدمة</span>
+            <span class="tag tag-navy">بالساعة أو اليوم</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-biz animate-on-scroll delay-1">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">💻</div>
+          <div class="zone-card-title">مساحات العمل المشترك</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">Coworking Space عصري للفريلانسرز وأصحاب المشاريع الصغيرة. ديسكات مريحة، إنترنت فايبر، طابعات، وجو من الإنتاجية. اشتغل بجد وانت محاط بناس بتعمل نفس الحاجة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">للفريلانسرز</span>
+            <span class="tag tag-navy">إنترنت فايبر</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-biz animate-on-scroll delay-2">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🎤</div>
+          <div class="zone-card-title">قاعة المؤتمرات</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">قاعة مؤتمرات ضخمة تتسع لـ ٣٠٠ شخص مجهزة لكل أنواع الفعاليات — مؤتمرات، ملتقيات، عروض منتجات، وحتى معارض متخصصة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">٣٠٠ شخص</span>
+            <span class="tag tag-navy">تجهيز متكامل</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-biz animate-on-scroll delay-3">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🛎️</div>
+          <div class="zone-card-title">الصالة التنفيذية</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">Executive Lounge هادية لكبار رجال الأعمال — جلوس فاخر، ضيافة راقية، خدمة شخصية، وخصوصية كاملة. المكان المثالي للاجتماعات الحساسة.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">Executive</span>
+            <span class="tag tag-navy">خصوصية تامة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     HEALTH & WELLNESS
+══════════════════════════════════════════════════════════ -->
+<section class="zone-section" id="wellness" aria-labelledby="health-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الطابق الثاني</span>
+      <h2 class="section-title" id="health-title">الصحة والعافية</h2>
+      <div class="divider"></div>
+      <p class="section-sub">اهتم بنفسك من جوّه وبرّه — صحة وجمال ولياقة في مكان واحد</p>
+    </div>
+    <div class="zone-grid">
+      <div class="zone-card z-wellness animate-on-scroll">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🏋️</div>
+          <div class="zone-card-title">الجيم والفيتنس</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">جيم مجهز بأحدث الأجهزة من كل الأنواع — كارديو، ويتس، functional training. مدربين محترفين بيصمموا برنامج مخصوص ليك. فيه كمان كلاسات جماعية يومية.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">٢٤ ساعة</span>
+            <span class="tag tag-navy">مدربين محترفين</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-wellness animate-on-scroll delay-1">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">💆</div>
+          <div class="zone-card-title">السبا والاسترخاء</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">سبا فاخرة بتقدم جلسات مساج تايلاندي وسويدي، جاكوزي، بخار، وتجارب استرخاء متكاملة. فاصل ما بين السيدات والرجال. روتين جديد يخليك تحس بالراحة الحقيقية.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">تجربة فاخرة</span>
+            <span class="tag tag-navy">فصل كامل</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-wellness animate-on-scroll delay-2">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">💅</div>
+          <div class="zone-card-title">مركز التجميل</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">صالون تجميل شامل للسيدات — كوافير، نيل أرت، مكياج، عنايات بشرة وشعر. مع صالون للرجال في منطقة منفصلة. خبراء متخصصين وأحدث التقنيات.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">خبراء متخصصين</span>
+            <span class="tag tag-navy">احجز مسبقًا</span>
+          </div>
+        </div>
+      </div>
+      <div class="zone-card z-wellness animate-on-scroll delay-3">
+        <div class="zone-card-header">
+          <div class="zone-card-icon">🏥</div>
+          <div class="zone-card-title">عيادة طبية وصيدلية</div>
+        </div>
+        <div class="zone-card-body">
+          <p class="zone-card-desc">عيادة طبية متكاملة بأطباء متخصصين للطوارئ والرعاية الأولية. وصيدلية مفتوحة طوال ساعات المول مع كل الأدوية والمستلزمات الطبية.</p>
+          <div class="zone-card-tags">
+            <span class="tag tag-gold">طوارئ ٢٤ ساعة</span>
+            <span class="tag tag-navy">أطباء متخصصين</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     EVENTS
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="events" aria-labelledby="events-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الفعاليات</span>
+      <h2 class="section-title" id="events-title">عندنا دايمًا حاجة جديدة</h2>
+      <div class="divider"></div>
+      <p class="section-sub">مهرجانات وعروض وأنشطة طول السنة — المول مش بس للتسوق دي وجهة للترفيه</p>
+    </div>
+    <div class="events-grid">
+      <div class="event-card animate-on-scroll">
+        <div class="event-banner event-banner-summer">🎉<div class="event-banner-label">جارٍ الآن</div></div>
+        <div class="event-body">
+          <div class="event-date">📅 يونيو — سبتمبر ٢٠٢٥</div>
+          <h3 class="event-title">مهرجان الصيف الكبير</h3>
+          <p class="event-desc">أكبر مهرجان تسوق صيفي في المنطقة — خصومات تصل لـ٧٠%، عروض يومية، وفعاليات ترفيهية لكل أفراد العيلة. ثلاثة أشهر من المتعة المستمرة.</p>
+        </div>
+      </div>
+      <div class="event-card animate-on-scroll delay-1">
+        <div class="event-banner event-banner-ramadan">🌙<div class="event-banner-label">كل رمضان</div></div>
+        <div class="event-body">
+          <div class="event-date">📅 رمضان ٢٠٢٦</div>
+          <h3 class="event-title">رمضان كريم في المول</h3>
+          <p class="event-desc">روح رمضان حاضرة في المول بكل تفاصيلها — ديكورات فانوس، سوق رمضاني، إفطار جماعي، وسهرات رمضانية مع أحلى الفرق الفنية.</p>
+        </div>
+      </div>
+      <div class="event-card animate-on-scroll delay-2">
+        <div class="event-banner event-banner-kids">🎠<div class="event-banner-label">كل أسبوع</div></div>
+        <div class="event-body">
+          <div class="event-date">📅 كل جمعة وسبت</div>
+          <h3 class="event-title">يوم الأطفال الأسبوعي</h3>
+          <p class="event-desc">كل يوم جمعة وسبت عندنا برنامج مخصوص للأطفال — عروض كراكوز، ورش فن، حفلات شخصيات كرتونية، وألعاب تفاعلية بلا توقف.</p>
+        </div>
+      </div>
+      <div class="event-card animate-on-scroll delay-3">
+        <div class="event-banner event-banner-business">💼<div class="event-banner-label">شهريًا</div></div>
+        <div class="event-body">
+          <div class="event-date">📅 كل شهر</div>
+          <h3 class="event-title">ملتقى وادي النطرون للأعمال</h3>
+          <p class="event-desc">ملتقى شهري يجمع رجال الأعمال والمستثمرين وأصحاب المشاريع الصغيرة في المنطقة. فرصة للتواصل وتبادل الخبرات واكتشاف فرص الاستثمار.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     INVESTMENT
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="investment" aria-labelledby="invest-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow" style="color: var(--gold);">فرص الاستثمار</span>
+      <h2 class="section-title" id="invest-title">استثمر في مستقبل وادي النطرون</h2>
+      <div class="divider"></div>
+      <p class="section-sub" style="color:rgba(255,255,255,0.6);">فرص الاستثمار مفتوحة لرجال الأعمال وأصحاب الماركات والمستثمرين</p>
+    </div>
+    <div class="investment-grid">
+      <div class="animate-on-scroll">
+        <h3 style="color: var(--gold); font-size: 1.4rem; margin-bottom: 1.5rem; font-weight: 900;">الوحدات المتاحة للتأجير</h3>
+        <div class="invest-card">
+          <h4>🏪 محلات تجارية — الطابق الأرضي</h4>
+          <p>مواقع استراتيجية عند المداخل الرئيسية وعلى الممرات الرئيسية بأعلى حركة مشاة. مثالية للماركات والمحلات اللي عايزة visibility عالية.</p>
+          <div class="area">من ٥٠م² لـ ٥٠٠م² | موقع بريميوم</div>
+        </div>
+        <div class="invest-card">
+          <h4>🍽️ وحدات فود كورت ومطاعم</h4>
+          <p>مواقع متميزة في منطقة الأكل والترفيه مع ترشيحات تهوية وتجهيزات مطبخ جاهزة. مناسبة للمطاعم والكافيهات وعربيات الفود.</p>
+          <div class="area">من ٢٠م² لـ ٣٠٠م² | طابق أرضي وأول</div>
+        </div>
+        <div class="invest-card">
+          <h4>🏢 مكاتب ووحدات تجارية</h4>
+          <p>وحدات مكتبية وتجارية في الطوابق العلوية. مثالية للشركات والمكاتب الإدارية اللي بتدور على موقع مركزي ومتميز في وادي النطرون.</p>
+          <div class="area">من ١٠٠م² لـ ١٠٠٠م² | طوابق ٣-٤</div>
+        </div>
+        <div class="invest-card">
+          <h4>🎪 فضاءات الفعاليات والعرض</h4>
+          <p>مساحات مؤقتة وشبه دائمة للمعارض والإطلاق التجاري وفعاليات الشركات. مرونة كاملة في التصميم والتجهيز.</p>
+          <div class="area">من ٢٠٠م² لـ ٢٠٠٠م² | الأتريوم والقاعات</div>
+        </div>
+
+        <div style="background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.3); border-radius: 12px; padding: 1.2rem; margin-top: 1rem;">
+          <h4 style="color: var(--gold); font-size: 1rem; margin-bottom: 0.5rem;">✨ مزايا الاستثمار في وادي النطرون جراند مول</h4>
+          <div style="color: rgba(255,255,255,0.6); font-size: 0.88rem; line-height: 1.8;">
+            ✓ زيارات مرتفعة تتجاوز ٢٠,٠٠٠ زائر يوميًا<br>
+            ✓ موقع استراتيجي على الطريق الصحراوي الغربي<br>
+            ✓ دعم تسويقي ومشاركة في كل الحملات الإعلانية<br>
+            ✓ نظام إيجار مرن يناسب كل المشاريع<br>
+            ✓ فريق إدارة محترف بيدعم كل المستثمرين
+          </div>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll delay-2">
+        <div class="invest-form">
+          <h3>🤝 استفسر عن الاستثمار</h3>
+          <p>ابعتلنا بياناتك وهيتواصل معاك فريق الاستثمار في أقرب وقت</p>
+          <div class="form-group">
+            <label for="inv-name">الاسم الكامل *</label>
+            <input type="text" id="inv-name" placeholder="اكتب اسمك هنا" required>
+          </div>
+          <div class="form-group">
+            <label for="inv-phone">رقم الموبايل *</label>
+            <input type="tel" id="inv-phone" placeholder="01xxxxxxxxx" required>
+          </div>
+          <div class="form-group">
+            <label for="inv-email">البريد الإلكتروني</label>
+            <input type="email" id="inv-email" placeholder="email@example.com">
+          </div>
+          <div class="form-group">
+            <label for="inv-type">نوع الوحدة المطلوبة</label>
+            <select id="inv-type">
+              <option value="">اختار نوع الوحدة</option>
+              <option value="retail">محل تجاري</option>
+              <option value="food">مطعم / كافيه</option>
+              <option value="office">مكتب تجاري</option>
+              <option value="event">مساحة فعاليات</option>
+              <option value="other">أخرى</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="inv-msg">تفاصيل إضافية</label>
+            <textarea id="inv-msg" placeholder="اكتب أي تفاصيل إضافية عن مشروعك أو احتياجاتك..."></textarea>
+          </div>
+          <button class="form-submit" onclick="submitInvestForm()">ابعت الطلب ✓</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SERVICES
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">الخدمات</span>
+      <h2 class="section-title" id="services-title">كل اللي محتاجه موجود</h2>
+      <div class="divider"></div>
+      <p class="section-sub">خدمات متكاملة بتضمن تجربة مريحة وسلسة طول وقت زيارتك</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-item animate-on-scroll"><div class="service-icon">🏧</div><div class="service-name">ماكينات ATM</div><div class="service-desc">ماكينات صراف آلي من كل البنوك موزعة على كل أدوار المول</div></div>
+      <div class="service-item animate-on-scroll delay-1"><div class="service-icon">🛎️</div><div class="service-name">خدمة العملاء</div><div class="service-desc">مكاتب خدمة عملاء في كل طابق — فريق بيساعدك في أي حاجة</div></div>
+      <div class="service-item animate-on-scroll delay-2"><div class="service-icon">🕌</div><div class="service-name">مصليات</div><div class="service-desc">مصليات مجهزة ومفروشة للرجال والسيدات في كل الطوابق</div></div>
+      <div class="service-item animate-on-scroll delay-3"><div class="service-icon">👶</div><div class="service-name">غرف الرضاعة</div><div class="service-desc">غرف مجهزة لتغيير الحفاضات ورضاعة الأطفال في خصوصية كاملة</div></div>
+      <div class="service-item animate-on-scroll"><div class="service-icon">📶</div><div class="service-name">واي فاي مجاني</div><div class="service-desc">إنترنت عالي السرعة مجاني في كل أرجاء المول</div></div>
+      <div class="service-item animate-on-scroll delay-1"><div class="service-icon">⚡</div><div class="service-name">شحن السيارات الكهربائية</div><div class="service-desc">محطات شحن EV في الجراج — اشحن سيارتك وانت بتتسوق</div></div>
+      <div class="service-item animate-on-scroll delay-2"><div class="service-icon">🔍</div><div class="service-name">المفقودات والمضروبات</div><div class="service-desc">مكتب مفقودات مركزي — لو نسيت حاجة هنساعدك تلاقيها</div></div>
+      <div class="service-item animate-on-scroll delay-3"><div class="service-icon">🔒</div><div class="service-name">الأمن والسلامة</div><div class="service-desc">فريق أمن ٢٤ ساعة وكاميرات مراقبة في كل مكان لضمان أمانك</div></div>
+      <div class="service-item animate-on-scroll"><div class="service-icon">🧳</div><div class="service-name">تخزين الحقائب</div><div class="service-desc">خدمة تخزين حقائب مؤمنة تقدر تسيب فيها مشترياتك وتكمل</div></div>
+      <div class="service-item animate-on-scroll delay-1"><div class="service-icon">♿</div><div class="service-name">إمكانية الوصول</div><div class="service-desc">منحدرات وأسانسيرات وتسهيلات كاملة لذوي الهمم</div></div>
+      <div class="service-item animate-on-scroll delay-2"><div class="service-icon">🛒</div><div class="service-name">عربيات التسوق</div><div class="service-desc">عربيات تسوق وكراسي أطفال متاحة مجانًا عند كل المداخل</div></div>
+      <div class="service-item animate-on-scroll delay-3"><div class="service-icon">🎁</div><div class="service-name">تغليف الهدايا</div><div class="service-desc">خدمة تغليف هدايا متميزة عند خدمة العملاء بأسعار رمزية</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     PARKING
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="parking" aria-labelledby="park-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow" style="color: var(--gold);">الجراج الذكي</span>
+      <h2 class="section-title" id="park-title">وقوف السيارات بلا ضغط</h2>
+      <div class="divider"></div>
+      <p class="section-sub" style="color:rgba(255,255,255,0.6);">نظام جراج ذكي بـ ٣٠٠٠ موقف — الدخول والخروج سهل ومنظم</p>
+    </div>
+    <div class="parking-grid">
+      <div class="parking-card animate-on-scroll">
+        <div class="parking-icon">🏗️</div>
+        <div class="parking-title">٤ طوابق جراج</div>
+        <div class="parking-desc">جراج متعدد الطوابق بـ ٣٠٠٠ موقف سيارة، مسقّف ومكيّف، مع تنظيم محكم لضمان دخول وخروج سلس حتى في أوقات الذروة.</div>
+      </div>
+      <div class="parking-card animate-on-scroll delay-1">
+        <div class="parking-icon">📱</div>
+        <div class="parking-title">نظام إرشاد ذكي</div>
+        <div class="parking-desc">شاشات إرشادية في كل مدخل تبين الأماكن الفاضية في الوقت الفعلي. مش محتاج تدور على مكان — النظام بيودّيك فيه مباشرة.</div>
+      </div>
+      <div class="parking-card animate-on-scroll delay-2">
+        <div class="parking-icon">⚡</div>
+        <div class="parking-title">شحن كهربائي</div>
+        <div class="parking-desc">٥٠ محطة شحن للسيارات الكهربائية موزعة على كل الطوابق. اشحن سيارتك وانت بتتسوق وتاكل — هتلاقيها جاهزة لما ترجع.</div>
+      </div>
+      <div class="parking-card animate-on-scroll delay-3">
+        <div class="parking-icon">👑</div>
+        <div class="parking-title">مواقف VIP</div>
+        <div class="parking-desc">منطقة وقوف مخصوصة للزوار VIP وذوي الهمم — قريبة من المداخل الرئيسية، واسعة، ومخصوصة ليكم.</div>
+      </div>
+      <div class="parking-card animate-on-scroll">
+        <div class="parking-icon">🎥</div>
+        <div class="parking-title">أمان ومراقبة</div>
+        <div class="parking-desc">كاميرات مراقبة تغطي كل نقطة في الجراج على مدار الساعة، مع فريق أمن متخصص لضمان سلامة سيارتك ومشترياتك.</div>
+      </div>
+      <div class="parking-card animate-on-scroll delay-1">
+        <div class="parking-icon">🆓</div>
+        <div class="parking-title">أول ساعتين مجانًا</div>
+        <div class="parking-desc">أول ساعتين وقوف مجانًا لكل الزوار. وبعد كده رسوم رمزية جدًا. أرخص من أي جراج في المنطقة مع أحسن خدمة.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════════════════════ -->
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="section-inner">
+    <div class="section-header animate-on-scroll">
+      <span class="section-eyebrow">كلمنا</span>
+      <h2 class="section-title" id="contact-title">تواصل معانا</h2>
+      <div class="divider"></div>
+      <p class="section-sub">فريقنا موجود دايمًا يرد عليك ويساعدك في أي استفسار</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info animate-on-scroll">
+        <h3>كلمنا على طول</h3>
+        <p>سواء عندك استفسار عن المحلات أو الفعاليات أو الاستثمار أو أي حاجة تانية — فريقنا موجود ومستنيك.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <h4>العنوان</h4>
+              <p>وادي النطرون، محافظة البحيرة — على الطريق الصحراوي الغربي، بجوار المدينة الجديدة</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <h4>تيليفون</h4>
+              <p>02-3XXXX-XXXX | 01XXXXXXXXX</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <h4>إيميل</h4>
+              <p>info@wadinatrun-mall.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <h4>ساعات العمل</h4>
+              <p>يوميًا من ١٠ الصبح لـ ١٢ بالليل — ٣٦٥ يوم في السنة</p>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/201000000000" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+          💬 كلمنا على واتساب
+        </a>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="فيسبوك">📘</a>
+          <a href="#" class="social-btn" aria-label="إنستاغرام">📷</a>
+          <a href="#" class="social-btn" aria-label="تيك توك">🎵</a>
+          <a href="#" class="social-btn" aria-label="يوتيوب">▶️</a>
+          <a href="#" class="social-btn" aria-label="تويتر">🐦</a>
+        </div>
+
+        <div class="contact-map-placeholder">
+          <div>
+            <div class="map-icon">🗺️</div>
+            <p>وادي النطرون جراند مول<br><strong style="color:var(--gold);">على الطريق الصحراوي الغربي</strong><br><small>افتح جوجل ماب للاتجاهات</small></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll delay-2">
+        <div class="invest-form">
+          <h3>ابعتلنا رسالة</h3>
+          <p>هيرد عليك فريقنا خلال ٢٤ ساعة</p>
+          <div class="form-group">
+            <label for="c-name">اسمك</label>
+            <input type="text" id="c-name" placeholder="اسمك الكريم">
+          </div>
+          <div class="form-group">
+            <label for="c-phone">موبايلك</label>
+            <input type="tel" id="c-phone" placeholder="01xxxxxxxxx">
+          </div>
+          <div class="form-group">
+            <label for="c-subject">موضوع الرسالة</label>
+            <select id="c-subject">
+              <option value="">اختار الموضوع</option>
+              <option value="info">استفسار عام</option>
+              <option value="invest">استثمار</option>
+              <option value="events">فعاليات</option>
+              <option value="complaint">شكوى</option>
+              <option value="suggestion">اقتراح</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="c-msg">رسالتك</label>
+            <textarea id="c-msg" placeholder="اكتب رسالتك هنا..." style="min-height: 130px;"></textarea>
+          </div>
+          <button class="form-submit" onclick="submitContactForm()">ابعت الرسالة ✓</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-about">
+      <h3>وادي النطرون جراند مول</h3>
+      <p>أكبر وجهة للتسوق والترفيه في وادي النطرون ومحيطها. مش مجرد مول — دي تجربة حياة كاملة فيها كل اللي محتاجه أنت وعيلتك. افتحنا ليكم كل يوم بكل سعادة.</p>
+    </div>
+    <div class="footer-col">
+      <h4>روابط سريعة</h4>
+      <ul>
+        <li><a href="#about">عن المول</a></li>
+        <li><a href="#directory">الدليل التفاعلي</a></li>
+        <li><a href="#fashion">الأزياء</a></li>
+        <li><a href="#tech">الإلكترونيات</a></li>
+        <li><a href="#kids">زون الأطفال</a></li>
+        <li><a href="#wellness">الصحة والعافية</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>خدمات</h4>
+      <ul>
+        <li><a href="#food">المطاعم والكافيهات</a></li>
+        <li><a href="#cinema">السينما</a></li>
+        <li><a href="#events">الفعاليات</a></li>
+        <li><a href="#parking">الجراج</a></li>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#business">مركز الأعمال</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>معلومات</h4>
+      <ul>
+        <li><a href="#investment">الاستثمار</a></li>
+        <li><a href="#contact">كلمنا</a></li>
+        <li><a href="#">الوظائف</a></li>
+        <li><a href="#">سياسة الخصوصية</a></li>
+        <li><a href="#">الشروط والأحكام</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© ٢٠٢٥ وادي النطرون جراند مول. جميع الحقوق محفوظة.</p>
+    <p style="color: rgba(255,255,255,0.2);">صُمِّم بشغف 🤍 من أجل وادي النطرون</p>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════════════════
+     DARK MODE TOGGLE + TOAST
+══════════════════════════════════════════════════════════ -->
+<button class="theme-toggle" id="themeToggle" aria-label="تغيير المظهر">🌙</button>
+<div id="toast" role="alert" aria-live="polite"></div>
+
+<!-- ══════════════════════════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════════════════════════ -->
+<script>
+/* ── PARTICLES ── */
+function createParticles() {
+  const container = document.getElementById('particles');
+  if (!container) return;
+  for (let i = 0; i < 40; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.cssText = `
+      left: ${Math.random() * 100}%;
+      animation-duration: ${6 + Math.random() * 8}s;
+      animation-delay: ${Math.random() * 6}s;
+      width: ${1 + Math.random() * 3}px;
+      height: ${1 + Math.random() * 3}px;
+      opacity: ${0.3 + Math.random() * 0.5};
+    `;
+    container.appendChild(p);
+  }
+}
+createParticles();
+
+/* ── COUNTER ANIMATION ── */
+function animateCounter(el, target) {
+  const duration = 2000;
+  const start = performance.now();
+  const suffix = target >= 1000 ? '' : '';
+  function step(now) {
+    const progress = Math.min((now - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const val = Math.floor(eased * target);
+    el.textContent = val >= 1000 ? val.toLocaleString('ar-EG') : val;
+    if (progress < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+const counterEls = document.querySelectorAll('[data-target]');
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      animateCounter(e.target, parseInt(e.target.dataset.target));
+      counterObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+counterEls.forEach(el => counterObserver.observe(el));
+
+/* ── SCROLL ANIMATIONS ── */
+const animEls = document.querySelectorAll('.animate-on-scroll');
+const animObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) e.target.classList.add('visible');
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+animEls.forEach(el => animObserver.observe(el));
+
+/* ── NAVBAR SCROLL ── */
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  if (window.scrollY > 50) {
+    nav.style.background = 'rgba(6,11,16,0.98)';
+  } else {
+    nav.style.background = 'rgba(13,27,42,0.95)';
+  }
+});
+
+/* ── HAMBURGER ── */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => {
+  const isOpen = mobileMenu.style.display === 'flex';
+  mobileMenu.style.display = isOpen ? 'none' : 'flex';
+  hamburger.setAttribute('aria-expanded', !isOpen);
+});
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => { mobileMenu.style.display = 'none'; });
+});
+
+/* ── ZONE INFO DATA ── */
+const zoneData = {
+  entrance: {
+    icon: '🏛️', name: 'المدخل الرئيسي',
+    desc: 'واجهة زجاجية فاخرة ارتفاعها ١٨ متر تعكس السماء وتستقبل الزوار بتجربة بصرية استثنائية. شاشات LED ضخمة وإضاءة ذهبية تخليك تحس بالفخامة من أول خطوة.',
+    features: ['واجهة زجاجية ١٨م ارتفاع', 'شاشات LED تفاعلية', 'مكتب استقبال VIP', 'نقطة أمن مجهزة', 'خرائط تفاعلية لكل الطوابق', 'دخول ذوي الهمم ميسّر']
+  },
+  atrium: {
+    icon: '⛲', name: 'الأتريوم المركزي',
+    desc: 'قلب المول الحقيقي — أتريوم ضخم بسقف زجاجي يدخل منه الضوء الطبيعي طوال النهار. نافورة راقصة تتحرك على الموسيقى، وشاشات LED بـ ٣٦٠ درجة، وجلسات مريحة على طراز الفنادق الفاخرة.',
+    features: ['نافورة راقصة موسيقية', 'سقف زجاجي بانورامي', 'شاشات LED 360 درجة', 'منطقة جلوس فاخرة', 'معارض فنية دورية', 'فعاليات موسمية مستمرة']
+  },
+  fashion: {
+    icon: '👗', name: 'منطقة الأزياء',
+    desc: 'أكبر منطقة أزياء في وادي النطرون — ٧٠+ محل بين ماركات عالمية ومحلية في الموضة الرجالية والسيدات والأطفال والرياضة والأحذية والأكسسوارات.',
+    features: ['٧٠+ ماركة متنوعة', 'موضة رجالية وسيدات وأطفال', 'أحذية وشنط وأكسسوارات', 'ملابس رياضية وكاجوال', 'خدمة تعديل الملابس', 'عروض موسمية دورية']
+  },
+  cinema: {
+    icon: '🎬', name: 'مجمع السينما',
+    desc: '١٢ قاعة عرض بأحدث تكنولوجيا السينما — IMAX ضخم، قاعات VIP بمقاعد جلدية، وقاعات عائلية. صوت Dolby Atmos وصورة 4K Crystal.',
+    features: ['٢ قاعة IMAX فاخرة', '٤ قاعات VIP كاملة', '٦ قاعات عائلية', 'صوت Dolby Atmos', 'صورة 4K Crystal Clear', 'حجز أونلاين سهل ومريح']
+  },
+  food: {
+    icon: '🍽️', name: 'فود كورت',
+    desc: '٨٠+ مطعم وكافيه من كل أنحاء العالم — مطبخ مصري وإيطالي وآسيوي وأمريكي. مع تراسات خارجية وجلوس داخلي مريح.',
+    features: ['٨٠+ مطعم وكافيه', 'مطبخ مصري وعالمي', 'كافيهات راقية ومتنوعة', 'حلويات وآيس كريم', 'تراسات خارجية', 'أوردر أونلاين متاح']
+  },
+  kids: {
+    icon: '🎠', name: 'زون الأطفال',
+    desc: 'مساحة ترفيهية ضخمة مخصصة للأطفال — ملاعب داخلية، أركيد، ورش تعليمية، وقاعات لحفلات أعياد الميلاد.',
+    features: ['ملاعب داخلية آمنة', 'ألعاب أركيد تفاعلية', 'ورش فن وعلوم', 'قاعات أعياد الميلاد', 'رقابة أمنية مستمرة', 'مناسب لـ ٢-١٦ سنة']
+  },
+  tech: {
+    icon: '📱', name: 'منطقة الإلكترونيات',
+    desc: 'أحدث الأجهزة والتكنولوجيا في مكان واحد — موبايلات، لابتوبات، جيمنج، سمارت هوم، وكل ملحقات التكنولوجيا.',
+    features: ['كل الماركات العالمية', 'تجربة قبل الشراء', 'أجهزة وملحقات', 'جيمنج وترفيه', 'منزل ذكي', 'تركيب وضمان']
+  },
+  wellness: {
+    icon: '💆', name: 'الصحة والعافية',
+    desc: 'منطقة متكاملة للصحة والجمال — جيم عالي التجهيز، سبا فاخرة، صالون تجميل، عيادة طبية، وصيدلية.',
+    features: ['جيم ٢٤/٧', 'سبا ومساج فاخر', 'صالون تجميل', 'عيادة طبية', 'صيدلية متكاملة', 'مدربين شخصيين']
+  },
+  business: {
+    icon: '💼', name: 'مركز الأعمال',
+    desc: 'بيئة عمل احترافية في قلب المول — غرف اجتماعات، مساحات Coworking، قاعة مؤتمرات، وصالة تنفيذية فاخرة.',
+    features: ['غرف اجتماعات مجهزة', 'Coworking Space', 'قاعة مؤتمرات ٣٠٠ شخص', 'صالة تنفيذية VIP', 'إنترنت فايبر فائق السرعة', 'ضيافة كاملة']
+  },
+  parking: {
+    icon: '🚗', name: 'الجراج الذكي',
+    desc: '٤ طوابق جراج متكاملة بـ ٣٠٠٠ موقف — نظام إرشاد ذكي، شحن كهربائي، مواقف VIP، وأمان على مدار الساعة.',
+    features: ['٣٠٠٠ موقف سيارة', 'نظام إرشاد فوري', '٥٠ محطة شحن EV', 'مواقف VIP', 'أمان ٢٤ ساعة', 'أول ساعتين مجانًا']
+  }
+};
+
+function showZoneInfo(zone) {
+  const data = zoneData[zone];
+  if (!data) return;
+  document.querySelectorAll('.map-zone').forEach(z => z.classList.remove('active'));
+  document.querySelector(`[data-zone="${zone}"]`)?.classList.add('active');
+  const panelHeader = document.querySelector('.panel-header');
+  const panelBody = document.getElementById('panelBody');
+  panelHeader.innerHTML = `<h3>${data.icon} ${data.name}</h3><p>اضغط على منطقة تانية للتبديل</p>`;
+  panelBody.innerHTML = `
+    <div class="panel-zone-icon">${data.icon}</div>
+    <div class="panel-zone-name">${data.name}</div>
+    <p class="panel-zone-desc">${data.desc}</p>
+    <div class="panel-features">
+      ${data.features.map(f => `<div class="panel-feature">${f}</div>`).join('')}
+    </div>
+    <a href="#contact" class="panel-cta">احجز أو استفسر →</a>
+  `;
+}
+
+/* ── KEYBOARD ACCESS FOR MAP ── */
+document.querySelectorAll('.map-zone').forEach(zone => {
+  zone.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      zone.click();
+    }
+  });
+});
+
+/* ── TOAST ── */
+function showToast(msg) {
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 3500);
+}
+
+/* ── FORMS ── */
+function submitInvestForm() {
+  const name = document.getElementById('inv-name').value.trim();
+  const phone = document.getElementById('inv-phone').value.trim();
+  if (!name || !phone) { showToast('⚠️ من فضلك ادخل اسمك ورقم موبايلك'); return; }
+  showToast('✅ تم إرسال طلبك! هيتواصل معاك فريق الاستثمار قريبًا');
+  document.getElementById('inv-name').value = '';
+  document.getElementById('inv-phone').value = '';
+  document.getElementById('inv-email').value = '';
+  document.getElementById('inv-msg').value = '';
+}
+
+function submitContactForm() {
+  const name = document.getElementById('c-name').value.trim();
+  const msg = document.getElementById('c-msg').value.trim();
+  if (!name || !msg) { showToast('⚠️ من فضلك ادخل اسمك ورسالتك'); return; }
+  showToast('✅ وصلتنا رسالتك! هنرد عليك خلال ٢٤ ساعة');
+  document.getElementById('c-name').value = '';
+  document.getElementById('c-phone').value = '';
+  document.getElementById('c-msg').value = '';
+}
+
+/* ── DARK MODE ── */
+const themeBtn = document.getElementById('themeToggle');
+let darkMode = false;
+themeBtn.addEventListener('click', () => {
+  darkMode = !darkMode;
+  document.body.classList.toggle('dark-mode', darkMode);
+  themeBtn.textContent = darkMode ? '☀️' : '🌙';
+  showToast(darkMode ? '🌙 الوضع الليلي مفعّل' : '☀️ الوضع النهاري مفعّل');
+});
+
+/* ── SMOOTH NAV ── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      const offset = 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
